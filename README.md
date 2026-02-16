@@ -1,6 +1,3 @@
-Here’s a clean, professional README you can paste directly into
-👉 https://github.com/itsAashutosh/service-booking-app
-
 Service Booking App — Online Appointment & Service Management Platform
 
 A full-stack web application that allows customers to browse services, book appointments, and manage schedules — while service providers track bookings and availability in real time.
