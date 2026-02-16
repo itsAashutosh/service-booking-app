@@ -1,0 +1,103 @@
+/* Services Page Styles */
+
+/* Header Section */
+.heroSection {
+    background-color: var(--primary);
+    padding: 6rem 0;
+    text-align: center;
+    color: white;
+}
+
+.heroTitle {
+    font-family: var(--font-playfair);
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.heroSubtitle {
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Common Section Styles */
+.section {
+    padding: 6rem 0;
+}
+
+.sectionAlt {
+    background-color: var(--surface-alt);
+    /* Light grey for contrast */
+}
+
+.sectionSurface {
+    background-color: var(--surface);
+    /* White */
+}
+
+/* Headings */
+.sectionHeader {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.sectionHeaderStart {
+    text-align: left;
+    margin-bottom: 3rem;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.sectionTitle {
+    font-family: var(--font-playfair);
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+
+.sectionDescription {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    max-width: 700px;
+}
+
+/* Grids */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+}
+
+/* Response for smaller screens - keeping 4 cols might be too tight, so adding media queries just in case, 
+   but user asked for "static" 4 cols. I'll stick to 4 cols as default but allow wrapping on mobile 
+   to avoid breaking the layout completely. */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heroTitle {
+        font-size: 2.5rem;
+    }
+
+    .sectionTitle {
+        font-size: 2rem;
+    }
+}

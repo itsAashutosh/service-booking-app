@@ -1,0 +1,58 @@
+/* Privacy Policy Styles */
+
+.container {
+    padding: 6rem 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.title {
+    font-family: var(--font-playfair);
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.lastUpdated {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 4rem;
+    display: block;
+}
+
+.content {
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.heading {
+    font-family: var(--font-playfair);
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.paragraph {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.list {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+}
+
+.listItem {
+    margin-bottom: 0.5rem;
+}
+
+.link {
+    color: var(--accent);
+    text-decoration: underline;
+}

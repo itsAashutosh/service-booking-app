@@ -1,0 +1,445 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    width: 100%;
+}
+
+/* Form Panel (Left) */
+.formPanel {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background-color: var(--background);
+}
+
+@media (min-width: 1024px) {
+    .formPanel {
+        width: 50%;
+        padding: 3rem;
+    }
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 440px;
+    animation: slideLeft 0.6s ease-out;
+}
+
+.mobileBrand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-family: var(--font-playfair);
+    font-size: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+    .mobileBrand {
+        display: none;
+    }
+}
+
+.progressContainer {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.stepCircle {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all var(--transition-normal);
+}
+
+.stepActive {
+    background-color: var(--primary);
+    color: white;
+}
+
+.stepInactive {
+    background-color: var(--surface-alt);
+    color: var(--text-muted);
+}
+
+.stepLine {
+    height: 4px;
+    width: 3rem;
+    border-radius: 2px;
+    background-color: var(--surface-alt);
+    overflow: hidden;
+}
+
+.stepLineFill {
+    height: 100%;
+    background-color: var(--primary);
+    transition: width var(--transition-normal);
+}
+
+.titleSection {
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-family: var(--font-playfair);
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.signInLink {
+    color: var(--accent);
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.signInLink:hover {
+    text-decoration: underline;
+}
+
+.formGroup {
+    margin-bottom: 1.25rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.input {
+    width: 100%;
+    height: 3rem;
+    padding: 0 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    background-color: transparent;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(26, 26, 26, 0.1);
+}
+
+.helperText {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+}
+
+.buttonGroup {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.backBtn {
+    padding: 0 1.5rem;
+    height: 3rem;
+    background-color: transparent;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.backBtn:hover {
+    background-color: var(--surface);
+    border-color: var(--primary);
+}
+
+.submitBtn {
+    flex: 1;
+    height: 3rem;
+    background-color: var(--primary);
+    color: white;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.submitBtn:hover {
+    background-color: #333;
+    transform: translateY(-1px);
+}
+
+.divider {
+    position: relative;
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.dividerLine {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background-color: var(--border);
+}
+
+.dividerText {
+    position: relative;
+    background-color: var(--background);
+    padding: 0 1rem;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.socialGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.socialBtn {
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background-color: transparent;
+    color: var(--text-main);
+    font-weight: 500;
+    transition: all var(--transition-fast);
+    cursor: pointer;
+}
+
+.socialBtn:hover {
+    background-color: var(--surface);
+    border-color: var(--primary);
+}
+
+.footerTerm {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+/* Visual Panel (Right) */
+.visualPanel {
+    display: none;
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--primary), #2a2a2a, var(--accent));
+    flex-direction: column;
+    justify-content: center;
+    padding: 3rem;
+    color: white;
+}
+
+@media (min-width: 1024px) {
+    .visualPanel {
+        display: flex;
+    }
+}
+
+.bgBlur1 {
+    position: absolute;
+    top: 5rem;
+    right: 2.5rem;
+    width: 18rem;
+    height: 18rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    filter: blur(64px);
+    z-index: 1;
+}
+
+.bgBlur2 {
+    position: absolute;
+    bottom: 5rem;
+    left: 2.5rem;
+    width: 24rem;
+    height: 24rem;
+    background-color: rgba(26, 26, 26, 0.3);
+    border-radius: 50%;
+    filter: blur(64px);
+    z-index: 1;
+}
+
+.visualContent {
+    position: relative;
+    z-index: 10;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.visualBrand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 3rem;
+    font-family: var(--font-playfair);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.visualHeading {
+    font-family: var(--font-playfair);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    animation: fadeUp 0.8s ease-out;
+}
+
+.visualText {
+    font-size: 1.125rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    animation: fadeUp 0.8s ease-out 0.2s backwards;
+}
+
+.featureList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    animation: fadeIn 1s ease-out 0.4s backwards;
+}
+
+.featureItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    opacity: 0.95;
+}
+
+.iconBox {
+    width: 2rem;
+    height: 2rem;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatarGroup {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    animation: fadeIn 1s ease-out 0.6s backwards;
+}
+
+.avatars {
+    display: flex;
+}
+
+.avatarImg {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    object-fit: cover;
+    margin-left: -0.75rem;
+}
+
+.avatarImg:first-child {
+    margin-left: 0;
+}
+
+.avatarCount {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-left: -0.75rem;
+}
+
+.joinText {
+    font-size: 0.875rem;
+    opacity: 0.8;
+}
+
+/* Animations */
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}

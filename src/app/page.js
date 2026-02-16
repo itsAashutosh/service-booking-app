@@ -1,66 +1,79 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Hero from '@/components/Hero';
+import ServiceCard from '@/components/ServiceCard';
+import { ChefHat, ShoppingBag, Star } from 'lucide-react';
 
 export default function Home() {
+  const services = [
+    {
+      title: "Personal Chef",
+      description: "Enjoy gourmet meals prepared in your own kitchen. Our chefs specialize in various cuisines and dietary requirements, ensuring a delightful dining experience.",
+      price: "From $150",
+      imageSrc: "https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80"
+    },
+    {
+      title: "Personal Shopper",
+      description: "Let our fashion and lifestyle experts curate your wardrobe or handle your grocery runs. We save you time while ensuring you get the best quality.",
+      price: "From $80",
+      imageSrc: "https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+    },
+    {
+      title: "Event Assistance",
+      description: "Hosting a party? We provide skilled staff to help with serving, bartending, and cleanup, allowing you to be the perfect host without the stress.",
+      price: "From $200",
+      imageSrc: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80"
+    }
+  ];
+
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <Hero />
+
+      <section id="services" className="section-padding">
+        <div className="container">
+          <div className="text-center" style={{ marginBottom: "4rem" }}>
+            <h2 className="heading-lg" style={{ marginBottom: "1rem" }}>What We Offer</h2>
+            <p style={{ maxWidth: "600px", margin: "0 auto" }}>Tailored to meet your exacting standards. Choose from our range of specialized personal assistance services.</p>
+          </div>
+
+          <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "2rem" }}>
+            {services.map((service, index) => (
+              <ServiceCard key={index} {...service} />
+            ))}
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="section-padding" style={{ backgroundColor: "var(--surface-alt)" }}>
+        <div className="container">
+          <div className="text-center" style={{ marginBottom: "3rem" }}>
+            <h2>Why Choose LuxeServices?</h2>
+          </div>
+
+          <div className="grid" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "2rem" }}>
+            <div className="text-center">
+              <div style={{ width: 60, height: 60, background: "var(--accent)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1.5rem", color: "white" }}>
+                <ChefHat size={30} />
+              </div>
+              <h3 style={{ fontSize: "1.25rem", marginBottom: "0.5rem" }}>Expert Professionals</h3>
+              <p>Every professional is vetted, background-checked, and highly skilled in their craft.</p>
+            </div>
+            <div className="text-center">
+              <div style={{ width: 60, height: 60, background: "var(--accent)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1.5rem", color: "white" }}>
+                <Star size={30} />
+              </div>
+              <h3 style={{ fontSize: "1.25rem", marginBottom: "0.5rem" }}>Premium Experience</h3>
+              <p>We focus on details that matter. From presentation to punctuality, expect the best.</p>
+            </div>
+            <div className="text-center">
+              <div style={{ width: 60, height: 60, background: "var(--accent)", borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center", margin: "0 auto 1.5rem", color: "white" }}>
+                <ShoppingBag size={30} />
+              </div>
+              <h3 style={{ fontSize: "1.25rem", marginBottom: "0.5rem" }}>Tailored to You</h3>
+              <p>Customized service plans that fit your lifestyle and specific requirements.</p>
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+    </main>
   );
 }

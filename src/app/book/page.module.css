@@ -1,0 +1,470 @@
+.container {
+    min-height: 100vh;
+    padding-top: var(--nav-height);
+    background-color: var(--background);
+}
+
+.heroSection {
+    background: linear-gradient(to bottom, var(--surface-alt), var(--background));
+    padding: 6rem 1rem 3rem;
+    text-align: center;
+}
+
+.heroContent {
+    max-width: 800px;
+    margin: 0 auto;
+    animation: fadeUp 0.8s ease-out;
+}
+
+.heroBadge {
+    display: inline-block;
+    color: var(--primary);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.heroTitle {
+    font-family: var(--font-playfair);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+}
+
+@media (min-width: 768px) {
+    .heroTitle {
+        font-size: 3rem;
+    }
+}
+
+.heroText {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formSection {
+    padding: 3rem 1rem;
+    max-width: 1100px;
+    /* Increased max-width for 2-column layout */
+    margin: 0 auto;
+}
+
+/* Layout Grid */
+.contentWrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+    .contentWrapper {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}
+
+/* Card Styles */
+.card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    overflow: hidden;
+}
+
+.cardHeader {
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.cardTitle {
+    font-family: var(--font-playfair);
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.cardContent {
+    padding: 2rem;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sidebarWidget {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.widgetTitle {
+    font-family: inherit;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--text-main);
+}
+
+/* Summary Widget */
+.summaryService {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.summaryIcon {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-color: #FDF3F0;
+    /* Light terracotta/orange bg */
+    color: #B94E32;
+    /* Terracotta icon color */
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.summaryText h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+}
+
+.summaryText p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Help Widget */
+.helpWidget {
+    background-color: #FBF7F4;
+    /* Warm creamy background */
+    border: 1px solid #EADDCD;
+}
+
+.contactRow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+    font-size: 0.95rem;
+}
+
+.contactRow:last-child {
+    margin-bottom: 0;
+}
+
+.contactIcon {
+    color: #C25E3E;
+}
+
+
+/* Progress Steps */
+.stepIndicator {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.stepItem {
+    display: flex;
+    align-items: center;
+}
+
+.stepCircle {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+    transition: all var(--transition-normal);
+}
+
+.stepActive {
+    background-color: var(--primary);
+    color: white;
+}
+
+.stepInactive {
+    background-color: var(--surface-alt);
+    color: var(--text-muted);
+}
+
+.stepLine {
+    height: 2px;
+    width: 3rem;
+    background-color: var(--surface-alt);
+    margin: 0 0.5rem;
+}
+
+.stepLineActive {
+    background-color: var(--primary);
+}
+
+/* Service Selection Grid */
+.serviceGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    .serviceGrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.serviceCard {
+    padding: 1.5rem;
+    border: 2px solid var(--border);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    text-align: left;
+    background: transparent;
+}
+
+.serviceCard:hover {
+    border-color: rgba(26, 26, 26, 0.5);
+}
+
+.serviceCardActive {
+    border-color: var(--primary);
+    background-color: rgba(26, 26, 26, 0.03);
+}
+
+.iconBox {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    background-color: var(--surface-alt);
+}
+
+.serviceTitle {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.serviceDesc {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.4;
+}
+
+/* Inputs & Form Elements */
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.input,
+.textarea,
+.select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 1rem;
+    background: white;
+    transition: border-color var(--transition-fast);
+}
+
+.input:focus,
+.textarea:focus,
+.select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px rgba(26, 26, 26, 0.1);
+}
+
+.grid2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    .grid2 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Time Slots */
+.timeGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+    .timeGrid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.timeBtn {
+    padding: 0.5rem;
+    font-size: 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    background: white;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.timeBtn:hover {
+    background-color: var(--surface-alt);
+}
+
+.timeBtnActive {
+    background-color: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.timeBtnActive:hover {
+    background-color: #333;
+}
+
+/* Buttons */
+.buttonRow {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    height: 2.5rem;
+    padding: 0 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.btnPrimary {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+}
+
+.btnPrimary:hover {
+    background-color: #333;
+    transform: translateY(-1px);
+}
+
+.btnOutline {
+    background-color: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-main);
+}
+
+.btnOutline:hover {
+    background-color: var(--surface-alt);
+    border-color: var(--text-main);
+}
+
+/* Success View */
+.successContainer {
+    text-align: center;
+    padding: 3rem 1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    animation: fadeUp 0.6s ease-out;
+}
+
+.successIcon {
+    width: 6rem;
+    height: 6rem;
+    background-color: rgba(212, 163, 115, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    color: var(--accent);
+}
+
+.summaryBox {
+    background-color: var(--surface-alt);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    text-align: left;
+    margin: 2rem 0;
+}
+
+.summaryRow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+}
+
+.summaryLabel {
+    color: var(--text-muted);
+}
+
+.summaryValue {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Animations */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.animFadeIn {
+    animation: fadeIn 0.4s ease-out;
+}
